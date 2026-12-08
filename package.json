@@ -93,12 +93,12 @@
       "biome check --no-errors-on-unmatched"
     ]
   },
-  "resolutions": {
-    "vite": "8.4.2"
-  },
   "name": "ridar-gallery",
   "packageManager": "yarn@4.13.0",
   "private": true,
+  "resolutions": {
+    "vite": "8.4.2"
+  },
   "scripts": {
     "build": "yarn db:generate && next build",
     "build-storybook": "storybook build",

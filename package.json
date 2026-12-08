@@ -85,7 +85,7 @@
     "storybook": "^10.6.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12"
   },
   "lint-staged": {
@@ -96,6 +96,9 @@
   "name": "ridar-gallery",
   "packageManager": "yarn@4.13.0",
   "private": true,
+  "resolutions": {
+    "vite": "8.4.2"
+  },
   "scripts": {
     "build": "yarn db:generate && next build",
     "build-storybook": "storybook build",

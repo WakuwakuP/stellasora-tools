@@ -85,13 +85,16 @@
     "storybook": "^10.6.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,json,jsonc}": [
       "biome check --no-errors-on-unmatched"
     ]
+  },
+  "resolutions": {
+    "vite": "8.4.2"
   },
   "name": "ridar-gallery",
   "packageManager": "yarn@4.13.0",

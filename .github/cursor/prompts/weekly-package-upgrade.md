@@ -1,6 +1,6 @@
 # Weekly package upgrade
 
-Upgrade outdated dependencies in this Yarn 4 / Node.js 24 project, leaving all
+Upgrade outdated dependencies in this Yarn 4 / Node.js 26 project, leaving all
 successful changes in the working tree. Read `AGENTS.md` (if present),
 `package.json`, the Yarn configuration, and relevant implementation before
 editing.
